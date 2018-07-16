@@ -11,10 +11,6 @@ Users will open the app and will start the game by getting a random letter and u
 
 # Technical
 * `Results` Code Data model1.
-   * 
-   * 
-   *  
-
 
 ## Models
 
