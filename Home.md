@@ -61,6 +61,7 @@ Users will open the app and will start the game by getting a random letter and u
 * Array of all the letters
 * Generate random array of 26 Letters
 * An algorithm to calculate the score 
+* Array of dictionaries to store high scores & usernames
 
 **Memo:**
 * Take input from user and add it to a temporary array
